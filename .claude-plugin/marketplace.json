@@ -1,0 +1,12 @@
+{
+  "name": "rulemont",
+  "owner": { "name": "Rulemont", "url": "https://rulemont.com" },
+  "description": "Rulemont plugins for Claude Code.",
+  "plugins": [
+    {
+      "name": "rulemont",
+      "source": "./plugins/rulemont",
+      "description": "Approval plans for AI agents: which actions wait for a person, and who decides."
+    }
+  ]
+}

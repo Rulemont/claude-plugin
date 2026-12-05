@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rulemont": {
+      "type": "http",
+      "url": "https://mcp.rulemont.com/mcp"
+    }
+  }
+}

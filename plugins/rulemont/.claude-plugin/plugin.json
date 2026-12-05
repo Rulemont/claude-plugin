@@ -1,0 +1,14 @@
+{
+  "name": "rulemont",
+  "version": "1.0.0",
+  "description": "Approval plans for AI agents: which actions wait for a person, when to hold them, and who decides.",
+  "author": { "name": "Rulemont", "url": "https://rulemont.com" },
+  "homepage": "https://rulemont.com/connect",
+  "repository": "https://github.com/Rulemont/claude-plugin",
+  "license": "MIT",
+  "keywords": ["human-in-the-loop", "approval", "ai-agents", "eu-ai-act", "oversight"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://rulemont.com/connect",
+  "supportUrl": "https://rulemont.com/connect#help",
+  "privacyPolicyUrl": "https://rulemont.com/privacy"
+}
