@@ -1,5 +1,7 @@
 # Rulemont for Claude
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/rulemont-claude-plugin-ud8fmx?v=c554a5e34d4ef6a6f373c0a9b10e7fae)](https://m8ven.ai/mcp/rulemont-claude-plugin-ud8fmx?s=readme)
+
 Ask Claude which of your AI agent's actions should wait for a person's yes. Rulemont answers with an approval plan: for each kind of action, when to hold it and who should decide, plus four rules that apply to every held action. In apps that support MCP Apps, the plan appears as an interactive view you can adjust.
 
 ## What it adds
